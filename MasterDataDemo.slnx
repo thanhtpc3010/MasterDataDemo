@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Connect.Shared/Connect.Shared.csproj" />
+  <Project Path="ExcelAddInData/ExcelAddInData.csproj" Id="4e1962a5-f45c-4fdc-b145-200909383cf4" />
+  <Project Path="MasterDataDemo/MasterDataDemo.csproj" />
+</Solution>

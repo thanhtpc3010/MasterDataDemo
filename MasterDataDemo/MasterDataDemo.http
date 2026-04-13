@@ -1,0 +1,6 @@
+@MasterDataDemo_HostAddress = http://localhost:5167
+
+GET {{MasterDataDemo_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
